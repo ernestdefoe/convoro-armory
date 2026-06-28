@@ -1,0 +1,17 @@
+{
+  "id": "convoro-armory",
+  "name": "Armory",
+  "version": "0.1.0",
+  "description": "Connect Battle.net and show off your World of Warcraft characters — class-colored character cards on member profiles, a main-character badge by your posts, and Battle.net sign-in. Dependency-free OAuth2 + the official Blizzard WoW API. Add your Blizzard API client id/secret in admin and pick a region.",
+  "author": "Convoro",
+  "convoro": ">=0.2.0",
+  "icon": "icon.svg",
+  "namespace": "Convoro\\Ext\\Armory\\",
+  "provider": "Convoro\\Ext\\Armory\\Extension",
+  "migrations": "migrations",
+  "admin_url": "/admin/ext/armory",
+  "nav": { "label": "Armory", "href": "/armory" },
+  "assets": { "forum": "assets/forum.js" },
+  "premium": false,
+  "price": 0
+}
